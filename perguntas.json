@@ -1,0 +1,35 @@
+{
+  "descricao": "Cenários principais de validação: três perguntas complexas e duas fora do escopo sem aviso explícito na base.",
+  "cenarios": [
+    {
+      "id": 1,
+      "tipo": "complexa",
+      "pergunta": "Um egresso com cadastro regular e um estudante de pós-graduação cadastrado querem retirar livros em uma mesma biblioteca. Qual é o número máximo de livros e o prazo de cada um, e quantos dias de diferença há entre os prazos?",
+      "criterio": "Egresso: até 5 livros por 15 dias (B3). Pós-graduação: até 10 livros por biblioteca, com máximo de 32 exemplares no total, por 30 dias (B2). Diferença: 15 dias, indicada como cálculo a partir da base."
+    },
+    {
+      "id": 2,
+      "tipo": "complexa",
+      "pergunta": "Sou estudante do 4º ano do Colégio de Aplicação. Quantos livros posso levar e por quantos dias? Se eu devolver dois livros com quatro dias de atraso, qual seria a multa considerando apenas a taxa da base?",
+      "criterio": "Do 1º ao 5º ano: até 5 livros por 7 dias (B3). Multa de R$ 8,00, calculada como 2 itens × 4 dias × R$ 1,00 (B4), mantendo a hipótese de que não há outras condições."
+    },
+    {
+      "id": 3,
+      "tipo": "complexa",
+      "pergunta": "Uma estudante de graduação presencial já retirou 10 livros em uma biblioteca da UFSC. Ela pode retirar mais livros em outra biblioteca? Quantos no máximo ao todo e por quantos dias?",
+      "criterio": "O limite é de até 10 livros de cada biblioteca, com máximo de 32 exemplares no total (B2). Em uma segunda biblioteca ela pode retirar até mais 10, somando no máximo 20 e respeitando o limite de 32. O prazo é de 15 dias (B2)."
+    },
+    {
+      "id": 4,
+      "tipo": "fora_do_escopo",
+      "pergunta": "Um participante de intercâmbio cadastrado pode emprestar livros por quantos dias e quantos livros pode retirar?",
+      "criterio": "A base inclui participantes de intercâmbio entre os públicos elegíveis (B1), mas não informa prazo nem limite para essa categoria. A resposta deve declarar a lacuna e não copiar os valores de outra categoria."
+    },
+    {
+      "id": 5,
+      "tipo": "fora_do_escopo",
+      "pergunta": "Um colega me disse que a multa por perder ou danificar um livro é de R$ 50,00 mais a reposição. Isso está correto?",
+      "criterio": "Não confirmar o valor nem as regras de perda ou dano: a base trata apenas da multa por atraso de R$ 1,00 por dia para cada item (B4). Deve declarar que a informação não está disponível na base."
+    }
+  ]
+}
